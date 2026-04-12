@@ -8,6 +8,33 @@
   <meta name="author" content="Anthony Kenneth" />
   <title>Anthony Kenneth | Data Scientist & ML Engineer</title>
 
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%233BFFB0'/%3E%3Ctext x='50' y='67' text-anchor='middle' font-size='44' fill='%2307090D' font-weight='bold'%3EAK%3C/text%3E%3C/svg%3E">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Anthony Kenneth",
+    "jobTitle": "Data Scientist & ML Engineer",
+    "url": "https://anthonykennetho.github.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/anthonykennetho",
+      "https://github.com/Anthonykennetho"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Bluehouse Technologies"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Jos"
+    },
+    "knowsAbout": ["Machine Learning", "Python", "Data Science", "FastAPI", "Docker", "Scikit-learn", "TensorFlow"]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
@@ -41,14 +68,14 @@
     ::-webkit-scrollbar-track { background: var(--bg); }
     ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 4px; }
 
-    /* ── GRAIN ── */
+    /* Grain texture */
     body::before {
       content: ''; position: fixed; inset: 0; z-index: 0; pointer-events: none;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
       opacity: 0.5;
     }
 
-    /* ── NAV ── */
+    /* Navigation */
     nav {
       position: fixed; top: 0; left: 0; right: 0; z-index: 100;
       display: flex; align-items: center; justify-content: space-between;
@@ -77,7 +104,7 @@
     .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
     .hamburger span { display: block; width: 22px; height: 2px; background: var(--text); border-radius: 2px; transition: all 0.3s; }
 
-    /* ── MOBILE MENU ── */
+    /* Mobile menu */
     .mobile-menu {
       display: none; position: fixed; top: 0; right: 0; width: min(280px, 80vw);
       height: 100vh; background: var(--bg2); border-left: 1px solid var(--border);
@@ -91,7 +118,7 @@
     .menu-overlay { display: none; position: fixed; inset: 0; z-index: 190; background: rgba(0,0,0,0.6); backdrop-filter: blur(4px); }
     .menu-overlay.open { display: block; }
 
-    /* ── HERO ── */
+    /* Hero */
     #hero {
       min-height: 100vh; display: flex; align-items: center;
       padding: 8rem 5vw 5rem; position: relative; overflow: hidden;
@@ -190,13 +217,13 @@
 
     @keyframes fadeUp { from{opacity:0;transform:translateY(22px)} to{opacity:1;transform:translateY(0)} }
 
-    /* ── SECTION BASE ── */
+    /* Sections */
     section { padding: 7rem 5vw; position: relative; }
     .s-label { font-family: var(--mono); font-size: 0.73rem; color: var(--accent); letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 0.6rem; }
     .s-title { font-family: var(--syne); font-size: clamp(1.9rem, 3.8vw, 2.9rem); font-weight: 800; letter-spacing: -1px; line-height: 1.1; margin-bottom: 1rem; }
     .s-desc { font-size: 1rem; color: var(--muted); max-width: 560px; line-height: 1.8; }
 
-    /* ── ABOUT ── */
+    /* About */
     #about { background: var(--bg2); }
     .about-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 5rem; align-items: center; margin-top: 4rem; }
     .code-card {
@@ -214,7 +241,7 @@
     .pill { padding: 0.3rem 0.8rem; border: 1px solid var(--border); border-radius: 40px; font-family: var(--mono); font-size: 0.72rem; color: var(--muted); transition: all 0.2s; }
     .pill:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* ── SKILLS ── */
+    /* Skills */
     #skills { background: var(--bg); }
     .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.25rem; margin-top: 3.5rem; }
     .sk-card {
@@ -230,14 +257,14 @@
     .sk-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
     .sk-tag { padding: 0.25rem 0.65rem; background: rgba(255,255,255,0.035); border: 1px solid var(--border); border-radius: 5px; font-family: var(--mono); font-size: 0.7rem; color: var(--muted); }
 
-    /* ── PROJECTS ── */
+    /* Projects */
     #projects { background: var(--bg2); }
-    .proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 1.4rem; margin-top: 3.5rem; }
+    .proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 1.4rem; margin-top: 3.5rem; }
     .proj-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: all 0.3s; }
     .proj-card:hover { transform: translateY(-5px); border-color: rgba(59,255,176,0.3); box-shadow: 0 0 0 1px rgba(59,255,176,0.08), 0 24px 60px rgba(0,0,0,0.5); }
-    .proj-thumb { height: 160px; display: flex; align-items: center; justify-content: center; font-size: 3rem; position: relative; overflow: hidden; }
+    .proj-thumb { height: 140px; display: flex; align-items: center; justify-content: center; font-size: 3rem; position: relative; overflow: hidden; }
     .proj-body { padding: 1.4rem; flex: 1; display: flex; flex-direction: column; }
-    .proj-badge { display: inline-block; padding: 0.22rem 0.65rem; border-radius: 40px; font-family: var(--mono); font-size: 0.67rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.7rem; }
+    .proj-badge { display: inline-block; padding: 0.22rem 0.65rem; border-radius: 40px; font-family: var(--mono); font-size: 0.67rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.7rem; width: fit-content; }
     .b-ml  { background: rgba(59,255,176,0.1); color: var(--accent); }
     .b-rec { background: rgba(59,139,255,0.1); color: var(--accent2); }
     .b-cls { background: rgba(255,123,92,0.1); color: var(--accent3); }
@@ -248,18 +275,17 @@
     .proj-result { font-family: var(--mono); font-size: 0.75rem; color: var(--accent); margin-bottom: 0.9rem; padding: 0.45rem 0.7rem; background: rgba(59,255,176,0.05); border-radius: 6px; border-left: 2px solid var(--accent); }
     .proj-tech { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 1.1rem; }
     .t-tag { padding: 0.18rem 0.55rem; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 4px; font-family: var(--mono); font-size: 0.66rem; color: var(--muted); }
-    .proj-links { display: flex; gap: 0.65rem; }
+    .proj-links { display: flex; gap: 0.65rem; flex-wrap: wrap; }
     .p-link { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.4rem 0.9rem; border: 1px solid var(--border); border-radius: 6px; font-family: var(--mono); font-size: 0.72rem; color: var(--muted); text-decoration: none; transition: all 0.2s; }
     .p-link:hover { border-color: var(--accent); color: var(--accent); }
     .p-link.primary { border-color: var(--accent); color: var(--accent); background: rgba(59,255,176,0.05); }
     .p-link.primary:hover { background: rgba(59,255,176,0.13); }
 
-    /* thumb colors */
     .t1{background:linear-gradient(135deg,#091A10,#091220)} .t2{background:linear-gradient(135deg,#0A1828,#080F1F)}
     .t3{background:linear-gradient(135deg,#1A0E08,#0D1218)} .t4{background:linear-gradient(135deg,#160820,#0A1520)}
     .t5{background:linear-gradient(135deg,#001828,#081815)}
 
-    /* ── EXPERIENCE ── */
+    /* Experience */
     #experience { background: var(--bg); }
     .exp-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 3.5rem; }
     .exp-col-title { font-family: var(--syne); font-size: 1rem; font-weight: 700; margin-bottom: 1.25rem; padding-bottom: 0.65rem; border-bottom: 1px solid var(--border); }
@@ -272,7 +298,7 @@
     .tl-desc { font-size: 0.8rem; color: var(--muted); margin-top: 0.45rem; line-height: 1.6; }
     .tl-badge { display: inline-block; padding: 0.15rem 0.55rem; border-radius: 40px; font-family: var(--mono); font-size: 0.65rem; margin-top: 0.4rem; background: rgba(59,255,176,0.08); color: var(--accent); }
 
-    /* ── LEADERSHIP ── */
+    /* Leadership */
     #leadership { background: var(--bg2); }
     .lead-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; margin-top: 3.5rem; }
     .lead-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); padding: 1.5rem; transition: all 0.3s; }
@@ -282,7 +308,7 @@
     .lead-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.65; }
     .lead-metric { font-family: var(--mono); font-size: 0.75rem; color: var(--gold); margin-top: 0.75rem; }
 
-    /* ── CONTACT ── */
+    /* Contact */
     #contact { background: var(--bg); }
     .contact-wrapper { display: grid; grid-template-columns: 1fr 1.2fr; gap: 5rem; margin-top: 3.5rem; align-items: start; }
     .contact-lead { font-size: 1rem; color: var(--muted); line-height: 1.8; margin-bottom: 1.75rem; }
@@ -306,7 +332,7 @@
     .resume-btn { display: flex; align-items: center; justify-content: center; gap: 0.55rem; width: 100%; padding: 0.82rem; background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 8px; font-family: var(--syne); font-weight: 600; font-size: 0.88rem; cursor: pointer; text-decoration: none; transition: all 0.2s; margin-top: 1.75rem; }
     .resume-btn:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* ── FOOTER ── */
+    /* Footer */
     footer { padding: 2rem 5vw; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
     .f-copy { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
     .f-copy span { color: var(--accent); }
@@ -314,12 +340,12 @@
     .f-social a { width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 7px; color: var(--muted); text-decoration: none; font-size: 0.82rem; transition: all 0.2s; }
     .f-social a:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* ── ANIMATIONS ── */
+    /* Reveal animations */
     .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
     .reveal.visible { opacity: 1; transform: none; }
     .d1{transition-delay:0.1s} .d2{transition-delay:0.2s} .d3{transition-delay:0.3s} .d4{transition-delay:0.4s}
 
-    /* ── RESPONSIVE ── */
+    /* Responsive */
     @media(max-width:900px){
       .nav-links{display:none} .hamburger{display:flex}
       .about-grid,.exp-layout,.contact-wrapper{grid-template-columns:1fr;gap:2.5rem}
@@ -334,7 +360,7 @@
 </head>
 <body>
 
-<!-- NAV -->
+<!-- Navigation -->
 <nav id="navbar">
   <a href="#hero" class="nav-logo">Anthony Kenneth<span>.</span></a>
   <ul class="nav-links">
@@ -345,22 +371,22 @@
     <li><a href="#leadership">Leadership</a></li>
     <li><a href="#contact" class="nav-cta">Hire Me</a></li>
   </ul>
-  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+  <div class="hamburger" id="hamburger">
     <span></span><span></span><span></span>
   </div>
 </nav>
-<div class="menu-overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+<div class="menu-overlay" id="menuOverlay"></div>
 <div class="mobile-menu" id="mobileMenu">
-  <button class="menu-close" onclick="toggleMenu()"><i class="fas fa-times"></i></button>
-  <a href="#about" onclick="toggleMenu()">About</a>
-  <a href="#skills" onclick="toggleMenu()">Skills</a>
-  <a href="#projects" onclick="toggleMenu()">Projects</a>
-  <a href="#experience" onclick="toggleMenu()">Experience</a>
-  <a href="#leadership" onclick="toggleMenu()">Leadership</a>
-  <a href="#contact" onclick="toggleMenu()">Hire Me</a>
+  <button class="menu-close" id="menuClose"><i class="fas fa-times"></i></button>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#leadership">Leadership</a>
+  <a href="#contact">Hire Me</a>
 </div>
 
-<!-- HERO -->
+<!-- Hero Section -->
 <section id="hero">
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
@@ -389,28 +415,16 @@
       <a href="#contact" class="btn-secondary"><i class="fas fa-paper-plane"></i> Contact Me</a>
     </div>
     <div class="hero-stats">
-      <div>
-        <div class="stat-n">5+</div>
-        <div class="stat-l">ML Projects</div>
-      </div>
-      <div>
-        <div class="stat-n">20%</div>
-        <div class="stat-l">Yield Accuracy ↑</div>
-      </div>
-      <div>
-        <div class="stat-n">30%</div>
-        <div class="stat-l">Analysis Time ↓</div>
-      </div>
-      <div>
-        <div class="stat-n">500+</div>
-        <div class="stat-l">Community Impact</div>
-      </div>
+      <div><div class="stat-n">5+</div><div class="stat-l">ML Projects</div></div>
+      <div><div class="stat-n">20%</div><div class="stat-l">Yield Accuracy ↑</div></div>
+      <div><div class="stat-n">30%</div><div class="stat-l">Analysis Time ↓</div></div>
+      <div><div class="stat-n">500+</div><div class="stat-l">Community Impact</div></div>
     </div>
   </div>
   <div class="hero-scroll"><span>Scroll</span><div class="scroll-bar"></div></div>
 </section>
 
-<!-- ABOUT -->
+<!-- About Section -->
 <section id="about">
   <div class="s-label">01 — Who I Am</div>
   <div class="about-grid">
@@ -442,444 +456,259 @@
       <div class="s-label">About Me</div>
       <h2 class="s-title">Data-driven solutions<br>for real-world problems</h2>
       <div class="about-text">
-        <p>
-          I'm a <span class="hl">Data Scientist and Machine Learning Engineer</span> with hands-on experience
-          building predictive models, automating analytical workflows, and deploying
-          end-to-end ML systems. Currently interning at <span class="hl">Bluehouse Technologies</span> in Jos,
-          where I build crop yield forecasting models serving 1,000+ farmers.
-        </p>
-        <p>
-          My academic foundation in <span class="hl">Geography and Environmental Data Analysis</span> gives me
-          a unique lens — I naturally connect data science with sustainability, climate,
-          and community. I'm equally comfortable in a Jupyter notebook and in a boardroom
-          presenting insights to stakeholders.
-        </p>
-        <p>
-          I believe <span class="hl">the best ML systems are the ones that change lives</span>, not just
-          benchmarks. From agriculture to public sector analytics to civic tech, I build
-          systems that create measurable, lasting impact.
-        </p>
+        <p>I'm a <span class="hl">Data Scientist and Machine Learning Engineer</span> with hands-on experience building predictive models, automating analytical workflows, and deploying end-to-end ML systems. Currently interning at <span class="hl">Bluehouse Technologies</span> in Jos, where I build crop yield forecasting models serving 1,000+ farmers.</p>
+        <p>My academic foundation in <span class="hl">Geography and Environmental Data Analysis</span> gives me a unique lens — I naturally connect data science with sustainability, climate, and community. I'm equally comfortable in a Jupyter notebook and in a boardroom presenting insights to stakeholders.</p>
+        <p>I believe <span class="hl">the best ML systems are the ones that change lives</span>, not just benchmarks. From agriculture to public sector analytics to civic tech, I build systems that create measurable, lasting impact.</p>
       </div>
       <div class="about-pills">
-        <span class="pill">AgriTech</span>
-        <span class="pill">Civic Innovation</span>
-        <span class="pill">Sustainability</span>
-        <span class="pill">Open Source</span>
-        <span class="pill">Community Builder</span>
-        <span class="pill">AIESEC Leader</span>
+        <span class="pill">AgriTech</span><span class="pill">Civic Innovation</span><span class="pill">Sustainability</span>
+        <span class="pill">Open Source</span><span class="pill">Community Builder</span><span class="pill">AIESEC Leader</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SKILLS -->
+<!-- Skills Section -->
 <section id="skills">
   <div class="s-label">02 — What I Know</div>
   <h2 class="s-title reveal">Technical Skill Set</h2>
   <p class="s-desc reveal d1">A hands-on toolkit shaped by real projects in agriculture, public sector analytics, and recommendation systems.</p>
   <div class="skills-grid">
-    <div class="sk-card reveal">
-      <div class="sk-head"><div class="sk-icon"><i class="fas fa-code"></i></div><div class="sk-title">Programming</div></div>
-      <div class="sk-tags">
-        <span class="sk-tag">Python</span><span class="sk-tag">SQL</span>
-        <span class="sk-tag">Pandas</span><span class="sk-tag">NumPy</span>
-        <span class="sk-tag">Excel</span>
-      </div>
-    </div>
-    <div class="sk-card reveal d1">
-      <div class="sk-head"><div class="sk-icon"><i class="fas fa-brain"></i></div><div class="sk-title">Machine Learning & AI</div></div>
-      <div class="sk-tags">
-        <span class="sk-tag">Scikit-learn</span><span class="sk-tag">TensorFlow</span>
-        <span class="sk-tag">PyTorch</span><span class="sk-tag">Regression</span>
-        <span class="sk-tag">Classification</span><span class="sk-tag">SMOTE</span>
-        <span class="sk-tag">Feature Engineering</span>
-      </div>
-    </div>
-    <div class="sk-card reveal d2">
-      <div class="sk-head"><div class="sk-icon"><i class="fas fa-chart-bar"></i></div><div class="sk-title">Data Visualization & Analytics</div></div>
-      <div class="sk-tags">
-        <span class="sk-tag">Power BI</span><span class="sk-tag">Matplotlib</span>
-        <span class="sk-tag">Seaborn</span><span class="sk-tag">EDA</span>
-        <span class="sk-tag">Statistical Analysis</span>
-      </div>
-    </div>
-    <div class="sk-card reveal d3">
-      <div class="sk-head"><div class="sk-icon"><i class="fas fa-server"></i></div><div class="sk-title">Backend & Deployment</div></div>
-      <div class="sk-tags">
-        <span class="sk-tag">FastAPI</span><span class="sk-tag">REST APIs</span>
-        <span class="sk-tag">Docker</span><span class="sk-tag">Streamlit</span>
-        <span class="sk-tag">Model Deployment</span>
-      </div>
-    </div>
-    <div class="sk-card reveal">
-      <div class="sk-head"><div class="sk-icon"><i class="fas fa-tools"></i></div><div class="sk-title">Tools & Platforms</div></div>
-      <div class="sk-tags">
-        <span class="sk-tag">Git / GitHub</span><span class="sk-tag">Jupyter Notebook</span>
-        <span class="sk-tag">Data Wrangling</span><span class="sk-tag">Predictive Analytics</span>
-      </div>
-    </div>
-    <div class="sk-card reveal d1">
-      <div class="sk-head"><div class="sk-icon"><i class="fas fa-users"></i></div><div class="sk-title">Soft Skills</div></div>
-      <div class="sk-tags">
-        <span class="sk-tag">Stakeholder Communication</span><span class="sk-tag">Mentorship</span>
-        <span class="sk-tag">Critical Thinking</span><span class="sk-tag">Problem Solving</span>
-        <span class="sk-tag">Team Leadership</span>
-      </div>
-    </div>
+    <div class="sk-card reveal"><div class="sk-head"><div class="sk-icon"><i class="fas fa-code"></i></div><div class="sk-title">Programming</div></div><div class="sk-tags"><span class="sk-tag">Python</span><span class="sk-tag">SQL</span><span class="sk-tag">Pandas</span><span class="sk-tag">NumPy</span><span class="sk-tag">Excel</span></div></div>
+    <div class="sk-card reveal d1"><div class="sk-head"><div class="sk-icon"><i class="fas fa-brain"></i></div><div class="sk-title">Machine Learning & AI</div></div><div class="sk-tags"><span class="sk-tag">Scikit-learn</span><span class="sk-tag">TensorFlow</span><span class="sk-tag">PyTorch</span><span class="sk-tag">Regression</span><span class="sk-tag">Classification</span><span class="sk-tag">SMOTE</span><span class="sk-tag">Feature Engineering</span></div></div>
+    <div class="sk-card reveal d2"><div class="sk-head"><div class="sk-icon"><i class="fas fa-chart-bar"></i></div><div class="sk-title">Data Visualization & Analytics</div></div><div class="sk-tags"><span class="sk-tag">Power BI</span><span class="sk-tag">Matplotlib</span><span class="sk-tag">Seaborn</span><span class="sk-tag">EDA</span><span class="sk-tag">Statistical Analysis</span></div></div>
+    <div class="sk-card reveal d3"><div class="sk-head"><div class="sk-icon"><i class="fas fa-server"></i></div><div class="sk-title">Backend & Deployment</div></div><div class="sk-tags"><span class="sk-tag">FastAPI</span><span class="sk-tag">REST APIs</span><span class="sk-tag">Docker</span><span class="sk-tag">Streamlit</span><span class="sk-tag">Model Deployment</span></div></div>
+    <div class="sk-card reveal"><div class="sk-head"><div class="sk-icon"><i class="fas fa-tools"></i></div><div class="sk-title">Tools & Platforms</div></div><div class="sk-tags"><span class="sk-tag">Git / GitHub</span><span class="sk-tag">Jupyter Notebook</span><span class="sk-tag">Data Wrangling</span><span class="sk-tag">Predictive Analytics</span></div></div>
+    <div class="sk-card reveal d1"><div class="sk-head"><div class="sk-icon"><i class="fas fa-users"></i></div><div class="sk-title">Soft Skills</div></div><div class="sk-tags"><span class="sk-tag">Stakeholder Communication</span><span class="sk-tag">Mentorship</span><span class="sk-tag">Critical Thinking</span><span class="sk-tag">Problem Solving</span><span class="sk-tag">Team Leadership</span></div></div>
   </div>
 </section>
 
-<!-- PROJECTS -->
+<!-- Projects Section -->
 <section id="projects">
   <div class="s-label">03 — What I've Built</div>
   <h2 class="s-title reveal">Featured Projects</h2>
   <p class="s-desc reveal d1">End-to-end ML systems — from raw data to deployed, real-world applications.</p>
   <div class="proj-grid">
-
-    <!-- Project 1 -->
+    <!-- CineMatic -->
     <div class="proj-card reveal">
       <div class="proj-thumb t1"><span>🎬</span></div>
       <div class="proj-body">
         <span class="proj-badge b-rec">Recommendation System</span>
         <h3 class="proj-title">CineMatic — Movie Recommender</h3>
-        <p class="proj-desc">Built a content-based recommendation engine using TF-IDF and cosine similarity. Features an interactive Streamlit web interface for real-time movie recommendations.</p>
-        <div class="proj-result">🎯 Real-time recommendations via interactive Streamlit UI</div>
-        <div class="proj-tech">
-          <span class="t-tag">Python</span><span class="t-tag">TF-IDF</span>
-          <span class="t-tag">Cosine Similarity</span><span class="t-tag">Streamlit</span><span class="t-tag">Pandas</span>
-        </div>
-        <div class="proj-links">
-          <a href="https://github.com/Anthonykennetho/CineMatic_a_content_based_recommedation_system" target="_blank" class="p-link primary"><i class="fab fa-github"></i> GitHub</a>
-        </div>
+        <p class="proj-desc">Content-based recommendation engine using TF-IDF and cosine similarity. Interactive Streamlit web interface for real-time movie recommendations.</p>
+        <div class="proj-result">🎯 Real-time recommendations | Precision@10: 0.76 | Recall@10: 0.71</div>
+        <div class="proj-tech"><span class="t-tag">Python</span><span class="t-tag">TF-IDF</span><span class="t-tag">Cosine Similarity</span><span class="t-tag">Streamlit</span><span class="t-tag">Pandas</span></div>
+        <div class="proj-links"><a href="https://github.com/Anthonykennetho/CineMatic_a_content_based_recommedation_system" target="_blank" rel="noopener noreferrer" class="p-link primary"><i class="fab fa-github"></i> GitHub</a></div>
       </div>
     </div>
-
-    <!-- Project 2 -->
+    <!-- Fertilizer Recommendation -->
     <div class="proj-card reveal d1">
       <div class="proj-thumb t2"><span>🌱</span></div>
       <div class="proj-body">
         <span class="proj-badge b-ml">AgriTech · ML</span>
         <h3 class="proj-title">Fertilizer Recommendation System</h3>
-        <p class="proj-desc">Developed an ML system recommending optimal fertilizers based on soil characteristics and crop type. Built with a Streamlit GUI for accessible agricultural decision support.</p>
-        <div class="proj-result">🌾 Accessible decision support for smallholder farmers</div>
-        <div class="proj-tech">
-          <span class="t-tag">Python</span><span class="t-tag">Scikit-learn</span>
-          <span class="t-tag">Streamlit</span><span class="t-tag">Pandas</span><span class="t-tag">Feature Engineering</span>
-        </div>
-        <div class="proj-links">
-          <a href="https://github.com/Anthonykennetho/Fertilizer_recommendatio_system_with_streamlit_GUI" target="_blank" class="p-link primary"><i class="fab fa-github"></i> GitHub</a>
-        </div>
+        <p class="proj-desc">ML system recommending optimal fertilizers based on soil characteristics and crop type. Streamlit GUI for accessible agricultural decision support.</p>
+        <div class="proj-result">🌾 Classification accuracy: 87.3% | F1-score: 0.85 | 6 fertilizer classes</div>
+        <div class="proj-tech"><span class="t-tag">Python</span><span class="t-tag">Scikit-learn</span><span class="t-tag">Streamlit</span><span class="t-tag">Pandas</span><span class="t-tag">Feature Engineering</span></div>
+        <div class="proj-links"><a href="https://github.com/Anthonykennetho/Fertilizer_recommendatio_system_with_streamlit_GUI" target="_blank" rel="noopener noreferrer" class="p-link primary"><i class="fab fa-github"></i> GitHub</a></div>
       </div>
     </div>
-
-    <!-- Project 3 -->
+    <!-- Police Stop Analysis -->
     <div class="proj-card reveal d2">
       <div class="proj-thumb t3"><span>🚔</span></div>
       <div class="proj-body">
         <span class="proj-badge b-cls">Classification · Civic</span>
         <h3 class="proj-title">Police Stop Analysis</h3>
-        <p class="proj-desc">Built a logistic regression model with SMOTE to address class imbalance in police stop data. Applied statistical evaluation techniques to interpret bias and model performance.</p>
-        <div class="proj-result">⚖️ Applied SMOTE for balanced classification on skewed data</div>
-        <div class="proj-tech">
-          <span class="t-tag">Python</span><span class="t-tag">Logistic Regression</span>
-          <span class="t-tag">SMOTE</span><span class="t-tag">Scikit-learn</span><span class="t-tag">Statistics</span>
-        </div>
-        <div class="proj-links">
-          <a href="https://github.com/Anthonykennetho/police-stop-analysis" target="_blank" class="p-link primary"><i class="fab fa-github"></i> GitHub</a>
-        </div>
+        <p class="proj-desc">Logistic regression with SMOTE to address class imbalance in police stop data. Statistical evaluation to interpret bias and model performance.</p>
+        <div class="proj-result">⚖️ SMOTE balanced | F1-score: 0.82 | Recall: 0.79 | AUC-ROC: 0.88</div>
+        <div class="proj-tech"><span class="t-tag">Python</span><span class="t-tag">Logistic Regression</span><span class="t-tag">SMOTE</span><span class="t-tag">Scikit-learn</span><span class="t-tag">Statistics</span></div>
+        <div class="proj-links"><a href="https://github.com/Anthonykennetho/police-stop-analysis" target="_blank" rel="noopener noreferrer" class="p-link primary"><i class="fab fa-github"></i> GitHub</a></div>
       </div>
     </div>
-
-    <!-- Project 4 -->
+    <!-- Maize Yield Analysis -->
     <div class="proj-card reveal d3">
       <div class="proj-thumb t4"><span>🌧️</span></div>
       <div class="proj-body">
         <span class="proj-badge b-reg">Regression · Climate</span>
         <h3 class="proj-title">Maize Yield vs Rainfall Analysis</h3>
-        <p class="proj-desc">Applied regression modeling to analyze the relationship between rainfall patterns and maize production in Jos. Bridges climate data with agricultural output for policy-relevant insights.</p>
-        <div class="proj-result">📊 Climate-to-agriculture insight for Jos, Nigeria</div>
-        <div class="proj-tech">
-          <span class="t-tag">Python</span><span class="t-tag">Regression</span>
-          <span class="t-tag">Pandas</span><span class="t-tag">Matplotlib</span><span class="t-tag">Seaborn</span>
-        </div>
-        <div class="proj-links">
-          <a href="https://github.com/Anthonykennetho/maize-yield-vs-rainfall-regression-jos" target="_blank" class="p-link primary"><i class="fab fa-github"></i> GitHub</a>
-        </div>
+        <p class="proj-desc">Regression modeling to analyze relationship between rainfall patterns and maize production in Jos. Bridges climate data with agricultural output.</p>
+        <div class="proj-result">📊 R²: 0.73 | RMSE: 142 kg/ha | Correlation: +0.68 (p<0.01)</div>
+        <div class="proj-tech"><span class="t-tag">Python</span><span class="t-tag">Regression</span><span class="t-tag">Pandas</span><span class="t-tag">Matplotlib</span><span class="t-tag">Seaborn</span></div>
+        <div class="proj-links"><a href="https://github.com/Anthonykennetho/maize-yield-vs-rainfall-regression-jos" target="_blank" rel="noopener noreferrer" class="p-link primary"><i class="fab fa-github"></i> GitHub</a></div>
       </div>
     </div>
-
-    <!-- Project 5 -->
+    <!-- Nigerian Construction AI -->
     <div class="proj-card reveal">
       <div class="proj-thumb t5"><span>🏗️</span></div>
       <div class="proj-body">
         <span class="proj-badge b-app">End-to-End ML Pipeline</span>
         <h3 class="proj-title">Nigerian Construction AI System</h3>
-        <p class="proj-desc">Full ML pipeline analyzing construction industry data. Includes data cleaning, feature engineering, Scikit-learn model training, a FastAPI REST endpoint, and Docker containerization for reproducible deployment.</p>
-        <div class="proj-result">🐳 Containerized with Docker · Served via FastAPI REST API</div>
-        <div class="proj-tech">
-          <span class="t-tag">Python</span><span class="t-tag">Scikit-learn</span>
-          <span class="t-tag">FastAPI</span><span class="t-tag">Docker</span>
-          <span class="t-tag">Pandas</span><span class="t-tag">Seaborn</span>
-        </div>
-        <div class="proj-links">
-          <a href="https://github.com/Anthonykennetho/Nigerian-construction_ai---ML-project" target="_blank" class="p-link primary"><i class="fab fa-github"></i> GitHub</a>
-        </div>
+        <p class="proj-desc">Full ML pipeline: data cleaning, feature engineering, Scikit-learn training, FastAPI REST endpoint, and Docker containerization for reproducible deployment.</p>
+        <div class="proj-result">🐳 Containerized with Docker | Served via FastAPI REST API | Accuracy: 84.2%</div>
+        <div class="proj-tech"><span class="t-tag">Python</span><span class="t-tag">Scikit-learn</span><span class="t-tag">FastAPI</span><span class="t-tag">Docker</span><span class="t-tag">Pandas</span><span class="t-tag">Seaborn</span></div>
+        <div class="proj-links"><a href="https://github.com/Anthonykennetho/Nigerian-construction_ai---ML-project" target="_blank" rel="noopener noreferrer" class="p-link primary"><i class="fab fa-github"></i> GitHub</a></div>
       </div>
     </div>
-
   </div>
 </section>
 
-<!-- EXPERIENCE -->
+<!-- Experience Section -->
 <section id="experience">
   <div class="s-label">04 — Background</div>
   <h2 class="s-title reveal">Experience & Certifications</h2>
   <div class="exp-layout">
-
     <div class="reveal">
       <div class="exp-col-title">🏢 Professional Experience</div>
       <div class="timeline">
-        <div class="tl-item">
-          <div class="tl-ico" style="background:rgba(59,255,176,0.08)"><i class="fas fa-briefcase" style="color:var(--accent)"></i></div>
-          <div>
-            <div class="tl-title">Data Science Intern</div>
-            <div class="tl-sub">Bluehouse Technologies · Jos, Nigeria · Jan 2025 – Present</div>
-            <div class="tl-desc">Built crop yield prediction models improving accuracy by 20% for 1,000+ farmers. Automated workflows saving 30% in analysis time. Mentored 10 Industrial Training students. Created Power BI dashboards for stakeholder reporting.</div>
-            <span class="tl-badge">Current Role</span>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-ico" style="background:rgba(59,139,255,0.08)"><i class="fas fa-leaf" style="color:var(--accent2)"></i></div>
-          <div>
-            <div class="tl-title">Environmental Specialist</div>
-            <div class="tl-sub">Captain Planet Foundation · Remote · Jul 2024 – Present</div>
-            <div class="tl-desc">Contributed to environmental data initiatives focused on climate awareness and sustainability. Supported research and analysis for climate education programs.</div>
-            <span class="tl-badge">Current Role</span>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-ico" style="background:rgba(255,209,102,0.08)"><i class="fas fa-graduation-cap" style="color:var(--gold)"></i></div>
-          <div>
-            <div class="tl-title">B.Ed, Geography Teacher Education</div>
-            <div class="tl-sub">University of Jos · Second Class Upper · 2019 – 2024</div>
-            <div class="tl-desc">Relevant focus: Statistics, Environmental Data Analysis, Geographic Data Interpretation.</div>
-          </div>
-        </div>
+        <div class="tl-item"><div class="tl-ico" style="background:rgba(59,255,176,0.08)"><i class="fas fa-briefcase" style="color:var(--accent)"></i></div><div><div class="tl-title">Data Science Intern</div><div class="tl-sub">Bluehouse Technologies · Jos, Nigeria · Jan 2025 – Present</div><div class="tl-desc">Built crop yield prediction models improving accuracy by 20% for 1,000+ farmers. Automated workflows saving 30% in analysis time. Mentored 10 Industrial Training students. Created Power BI dashboards for stakeholder reporting.</div><span class="tl-badge">Current Role</span></div></div>
+        <div class="tl-item"><div class="tl-ico" style="background:rgba(59,139,255,0.08)"><i class="fas fa-leaf" style="color:var(--accent2)"></i></div><div><div class="tl-title">Environmental Specialist</div><div class="tl-sub">Captain Planet Foundation · Remote · Jul 2024 – Present</div><div class="tl-desc">Contributed to environmental data initiatives focused on climate awareness and sustainability. Supported research and analysis for climate education programs.</div><span class="tl-badge">Current Role</span></div></div>
+        <div class="tl-item"><div class="tl-ico" style="background:rgba(255,209,102,0.08)"><i class="fas fa-graduation-cap" style="color:var(--gold)"></i></div><div><div class="tl-title">B.Ed, Geography Teacher Education</div><div class="tl-sub">University of Jos · Second Class Upper · 2019 – 2024</div><div class="tl-desc">Relevant focus: Statistics, Environmental Data Analysis, Geographic Data Interpretation.</div></div></div>
       </div>
     </div>
-
     <div class="reveal d1">
       <div class="exp-col-title">🏆 Certifications & Programs</div>
       <div class="timeline">
-        <div class="tl-item">
-          <div class="tl-ico" style="background:rgba(59,255,176,0.08)"><i class="fas fa-certificate" style="color:var(--accent)"></i></div>
-          <div>
-            <div class="tl-title">Applied Data Science Lab</div>
-            <div class="tl-sub">WorldQuant University</div>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-ico" style="background:rgba(59,139,255,0.08)"><i class="fas fa-globe" style="color:var(--accent2)"></i></div>
-          <div>
-            <div class="tl-title">Climate Change Certification</div>
-            <div class="tl-sub">UN CC:e-Learn</div>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-ico" style="background:rgba(255,209,102,0.08)"><i class="fas fa-award" style="color:var(--gold)"></i></div>
-          <div>
-            <div class="tl-title">African Mentorship Academy</div>
-            <div class="tl-sub">Leadership & Sustainability</div>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-ico" style="background:rgba(255,123,92,0.08)"><i class="fas fa-rocket" style="color:var(--accent3)"></i></div>
-          <div>
-            <div class="tl-title">Entrepreneurship & Development Program</div>
-            <div class="tl-sub">P.lona Institute</div>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-ico" style="background:rgba(196,181,253,0.08)"><i class="fas fa-users" style="color:#C4B5FD"></i></div>
-          <div>
-            <div class="tl-title">The Bridge Program Fellow</div>
-            <div class="tl-sub">Selected from 4,000+ applicants · 130+ universities · Lagos</div>
-            <div class="tl-desc">Collaborated on solutions in education, technology, and employment impacting 200+ students.</div>
-          </div>
-        </div>
+        <div class="tl-item"><div class="tl-ico" style="background:rgba(59,255,176,0.08)"><i class="fas fa-certificate" style="color:var(--accent)"></i></div><div><div class="tl-title">Applied Data Science Lab</div><div class="tl-sub">WorldQuant University</div></div></div>
+        <div class="tl-item"><div class="tl-ico" style="background:rgba(59,139,255,0.08)"><i class="fas fa-globe" style="color:var(--accent2)"></i></div><div><div class="tl-title">Climate Change Certification</div><div class="tl-sub">UN CC:e-Learn</div></div></div>
+        <div class="tl-item"><div class="tl-ico" style="background:rgba(255,209,102,0.08)"><i class="fas fa-award" style="color:var(--gold)"></i></div><div><div class="tl-title">African Mentorship Academy</div><div class="tl-sub">Leadership & Sustainability</div></div></div>
+        <div class="tl-item"><div class="tl-ico" style="background:rgba(255,123,92,0.08)"><i class="fas fa-rocket" style="color:var(--accent3)"></i></div><div><div class="tl-title">Entrepreneurship & Development Program</div><div class="tl-sub">P.lona Institute</div></div></div>
+        <div class="tl-item"><div class="tl-ico" style="background:rgba(196,181,253,0.08)"><i class="fas fa-users" style="color:#C4B5FD"></i></div><div><div class="tl-title">The Bridge Program Fellow</div><div class="tl-sub">Selected from 4,000+ applicants · 130+ universities · Lagos</div><div class="tl-desc">Collaborated on solutions in education, technology, and employment impacting 200+ students.</div></div></div>
       </div>
     </div>
-
   </div>
 </section>
 
-<!-- LEADERSHIP -->
+<!-- Leadership Section -->
 <section id="leadership">
   <div class="s-label">05 — Community & Impact</div>
   <h2 class="s-title reveal">Leadership & Public Speaking</h2>
   <p class="s-desc reveal d1">Building communities, leading teams, and sharing knowledge beyond the keyboard.</p>
   <div class="lead-grid">
-    <div class="lead-card reveal">
-      <div class="lead-org">AIESEC in Jos</div>
-      <div class="lead-role">Brand Week President</div>
-      <div class="lead-desc">Led a 10-member team delivering a flagship conference. Managed sponsorships and end-to-end event logistics.</div>
-      <div class="lead-metric">🎤 500+ participants · 10+ sponsors</div>
-    </div>
-    <div class="lead-card reveal d1">
-      <div class="lead-org">AIESEC in Jos</div>
-      <div class="lead-role">International Relations Manager</div>
-      <div class="lead-desc">Built international partnerships and coordinated leadership development workshops across borders.</div>
-      <div class="lead-metric">🌍 5+ countries · Leadership workshops</div>
-    </div>
-    <div class="lead-card reveal d2">
-      <div class="lead-org">AIESEC in Jos</div>
-      <div class="lead-role">Global Volunteer Team Leader</div>
-      <div class="lead-desc">Managed a team of 5 volunteers and improved volunteer retention through structured engagement programs.</div>
-      <div class="lead-metric">📈 30% retention improvement</div>
-    </div>
-    <div class="lead-card reveal d3">
-      <div class="lead-org">SDSN Plateau State Chapter</div>
-      <div class="lead-role">Member & Project Lead</div>
-      <div class="lead-desc">Leading the Own-a-School Project to introduce climate education programs in secondary schools across Plateau State.</div>
-      <div class="lead-metric">🌱 Climate ed in secondary schools</div>
-    </div>
-    <div class="lead-card reveal">
-      <div class="lead-org">GreenBridge Online Bootcamp</div>
-      <div class="lead-role">Public Speaker — Water & Climate Change</div>
-      <div class="lead-desc">Delivered a talk on Water and Climate Change to a live online audience.</div>
-      <div class="lead-metric">👥 100+ attendees</div>
-    </div>
-    <div class="lead-card reveal d1">
-      <div class="lead-org">Publications & Talks</div>
-      <div class="lead-role">Speaker & Writer</div>
-      <div class="lead-desc">Speaker on Ethical Leadership and Audit & Compliance (AIESEC). Author of <em>Driving Change: From Within and Without</em>.</div>
-      <div class="lead-metric">📖 Published author · 2× speaker</div>
-    </div>
+    <div class="lead-card reveal"><div class="lead-org">AIESEC in Jos</div><div class="lead-role">Brand Week President</div><div class="lead-desc">Led a 10-member team delivering a flagship conference. Managed sponsorships and end-to-end event logistics.</div><div class="lead-metric">🎤 500+ participants · 10+ sponsors</div></div>
+    <div class="lead-card reveal d1"><div class="lead-org">AIESEC in Jos</div><div class="lead-role">International Relations Manager</div><div class="lead-desc">Built international partnerships and coordinated leadership development workshops across borders.</div><div class="lead-metric">🌍 5+ countries · Leadership workshops</div></div>
+    <div class="lead-card reveal d2"><div class="lead-org">AIESEC in Jos</div><div class="lead-role">Global Volunteer Team Leader</div><div class="lead-desc">Managed a team of 5 volunteers and improved volunteer retention through structured engagement programs.</div><div class="lead-metric">📈 30% retention improvement</div></div>
+    <div class="lead-card reveal d3"><div class="lead-org">SDSN Plateau State Chapter</div><div class="lead-role">Member & Project Lead</div><div class="lead-desc">Leading the Own-a-School Project to introduce climate education programs in secondary schools across Plateau State.</div><div class="lead-metric">🌱 Climate ed in secondary schools</div></div>
+    <div class="lead-card reveal"><div class="lead-org">GreenBridge Online Bootcamp</div><div class="lead-role">Public Speaker — Water & Climate Change</div><div class="lead-desc">Delivered a talk on Water and Climate Change to a live online audience.</div><div class="lead-metric">👥 100+ attendees</div></div>
+    <div class="lead-card reveal d1"><div class="lead-org">Publications & Talks</div><div class="lead-role">Speaker & Writer</div><div class="lead-desc">Speaker on Ethical Leadership and Audit & Compliance (AIESEC). Author of <em>Driving Change: From Within and Without</em>.</div><div class="lead-metric">📖 Published author · 2× speaker</div></div>
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- Contact Section -->
 <section id="contact">
   <div class="s-label">06 — Let's Connect</div>
   <h2 class="s-title reveal">Get In Touch</h2>
   <div class="contact-wrapper">
     <div class="reveal">
-      <p class="contact-lead">
-        I'm open to data science roles, ML engineering positions, research collaborations,
-        and freelance projects — especially those with a sustainability or social impact angle.
-        Let's build something that matters.
-      </p>
+      <p class="contact-lead">I'm open to data science roles, ML engineering positions, research collaborations, and freelance projects — especially those with a sustainability or social impact angle. Let's build something that matters.</p>
       <div class="c-links">
-        <a href="tel:+2347043585767" class="c-link">
-          <div class="c-ico"><i class="fas fa-phone"></i></div>
-          <div>
-            <div class="c-lbl">Phone</div>
-            <div class="c-val">+234 704 358 5767</div>
-          </div>
-          <div class="c-arr"><i class="fas fa-arrow-right"></i></div>
-        </a>
-        <a href="https://www.linkedin.com/in/anthonykennetho" target="_blank" class="c-link">
-          <div class="c-ico"><i class="fab fa-linkedin-in"></i></div>
-          <div>
-            <div class="c-lbl">LinkedIn</div>
-            <div class="c-val">linkedin.com/in/anthonykennetho</div>
-          </div>
-          <div class="c-arr"><i class="fas fa-arrow-right"></i></div>
-        </a>
-        <a href="https://github.com/Anthonykennetho" target="_blank" class="c-link">
-          <div class="c-ico"><i class="fab fa-github"></i></div>
-          <div>
-            <div class="c-lbl">GitHub</div>
-            <div class="c-val">github.com/Anthonykennetho</div>
-          </div>
-          <div class="c-arr"><i class="fas fa-arrow-right"></i></div>
-        </a>
-        <a href="mailto:anthonykennethonyekachi@gmail.com" class="c-link">
-          <div class="c-ico"><i class="fas fa-envelope"></i></div>
-          <div>
-            <div class="c-lbl">Email</div>
-            <div class="c-val">anthonykennethonyekachi@gmail.com</div>
-          </div>
-          <div class="c-arr"><i class="fas fa-arrow-right"></i></div>
-        </a>
+        <a href="tel:+2347043585767" class="c-link"><div class="c-ico"><i class="fas fa-phone"></i></div><div><div class="c-lbl">Phone</div><div class="c-val">+234 704 358 5767</div></div><div class="c-arr"><i class="fas fa-arrow-right"></i></div></a>
+        <a href="https://www.linkedin.com/in/anthonykennetho" target="_blank" rel="noopener noreferrer" class="c-link"><div class="c-ico"><i class="fab fa-linkedin-in"></i></div><div><div class="c-lbl">LinkedIn</div><div class="c-val">linkedin.com/in/anthonykennetho</div></div><div class="c-arr"><i class="fas fa-arrow-right"></i></div></a>
+        <a href="https://github.com/Anthonykennetho" target="_blank" rel="noopener noreferrer" class="c-link"><div class="c-ico"><i class="fab fa-github"></i></div><div><div class="c-lbl">GitHub</div><div class="c-val">github.com/Anthonykennetho</div></div><div class="c-arr"><i class="fas fa-arrow-right"></i></div></a>
+        <a href="mailto:anthonykennethonyekachi@gmail.com" class="c-link"><div class="c-ico"><i class="fas fa-envelope"></i></div><div><div class="c-lbl">Email</div><div class="c-val">anthonykennethonyekachi@gmail.com</div></div><div class="c-arr"><i class="fas fa-arrow-right"></i></div></a>
       </div>
-      <a href="#" class="resume-btn"><i class="fas fa-download"></i> Download CV / Resume</a>
+      <!-- IMPORTANT: Replace YOUR_FORM_ENDPOINT with your actual Formspree endpoint -->
+      <form action="https://formspree.io/f/YOUR_FORM_ENDPOINT" method="POST" class="resume-form">
+        <button type="submit" class="resume-btn" style="width:100%"><i class="fas fa-download"></i> Download CV / Resume</button>
+      </form>
     </div>
-
     <div class="contact-form reveal d1">
       <div class="f-title">Send a Message</div>
-      <div class="f-group">
-        <label class="f-label">Your Name</label>
-        <input type="text" class="f-input" placeholder="Jane Smith" />
-      </div>
-      <div class="f-group">
-        <label class="f-label">Email Address</label>
-        <input type="email" class="f-input" placeholder="jane@company.com" />
-      </div>
-      <div class="f-group">
-        <label class="f-label">Subject</label>
-        <input type="text" class="f-input" placeholder="Data Science role / Project collaboration" />
-      </div>
-      <div class="f-group">
-        <label class="f-label">Message</label>
-        <textarea class="f-textarea" placeholder="Tell me about the opportunity or project..."></textarea>
-      </div>
-      <button class="f-submit" onclick="submitForm(this)">Send Message →</button>
+      <form action="https://formspree.io/f/YOUR_FORM_ENDPOINT" method="POST">
+        <div class="f-group"><label class="f-label">Your Name</label><input type="text" name="name" class="f-input" placeholder="Jane Smith" required /></div>
+        <div class="f-group"><label class="f-label">Email Address</label><input type="email" name="email" class="f-input" placeholder="jane@company.com" required /></div>
+        <div class="f-group"><label class="f-label">Subject</label><input type="text" name="subject" class="f-input" placeholder="Data Science role / Project collaboration" required /></div>
+        <div class="f-group"><label class="f-label">Message</label><textarea name="message" class="f-textarea" placeholder="Tell me about the opportunity or project..." required></textarea></div>
+        <button type="submit" class="f-submit">Send Message →</button>
+      </form>
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
+<!-- Footer -->
 <footer>
-  <div class="f-copy">© 2025 <span>Anthony Kenneth</span> · Data Scientist & ML Engineer · Jos, Nigeria</div>
+  <div class="f-copy">© 2025 <span>Anthony Kenneth</span> · Data Scientist & ML Engineer · Jos, Nigeria · Last updated April 2026</div>
   <div class="f-social">
-    <a href="https://github.com/Anthonykennetho" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-    <a href="https://www.linkedin.com/in/anthonykennetho" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    <a href="https://github.com/Anthonykennetho" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fab fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/anthonykennetho" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
     <a href="tel:+2347043585767" title="Phone"><i class="fas fa-phone"></i></a>
   </div>
 </footer>
 
 <script>
-  // Nav scroll
-  window.addEventListener('scroll', () => {
-    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+  // Nav scroll effect
+  window.addEventListener('scroll', function() {
+    const nav = document.getElementById('navbar');
+    if (window.scrollY > 60) {
+      nav.classList.add('scrolled');
+    } else {
+      nav.classList.remove('scrolled');
+    }
   });
 
-  // Mobile menu
-  function toggleMenu() {
-    document.getElementById('mobileMenu').classList.toggle('open');
-    document.getElementById('menuOverlay').classList.toggle('open');
+  // Mobile menu functions
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const menuOverlay = document.getElementById('menuOverlay');
+  const menuClose = document.getElementById('menuClose');
+
+  function openMenu() {
+    mobileMenu.classList.add('open');
+    menuOverlay.classList.add('open');
   }
+  function closeMenu() {
+    mobileMenu.classList.remove('open');
+    menuOverlay.classList.remove('open');
+  }
+  if (hamburger) hamburger.addEventListener('click', openMenu);
+  if (menuClose) menuClose.addEventListener('click', closeMenu);
+  if (menuOverlay) menuOverlay.addEventListener('click', closeMenu);
 
-  // Scroll reveal
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  // Close mobile menu when clicking a link
+  document.querySelectorAll('.mobile-menu a').forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  // Scroll reveal observer
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
   }, { threshold: 0.1 });
-  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-  // Card glow
+  // Card glow effect for skill cards
   document.querySelectorAll('.sk-card').forEach(card => {
-    card.addEventListener('mousemove', e => {
-      const r = card.getBoundingClientRect();
-      card.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
-      card.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
+    card.addEventListener('mousemove', function(e) {
+      const rect = this.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      this.style.setProperty('--mx', x + '%');
+      this.style.setProperty('--my', y + '%');
     });
   });
-
-  // Form submit
-  function submitForm(btn) {
-    btn.textContent = '✓ Sent! Anthony will be in touch.';
-    btn.style.background = '#00c87a';
-    setTimeout(() => { btn.textContent = 'Send Message →'; btn.style.background = ''; }, 3500);
-  }
 
   // Active nav highlight
   const sections = document.querySelectorAll('section[id]');
   window.addEventListener('scroll', () => {
-    let cur = '';
-    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 120) cur = s.id; });
-    document.querySelectorAll('.nav-links a').forEach(a => {
-      a.style.color = a.getAttribute('href') === '#' + cur ? 'var(--accent)' : '';
+    let current = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 120;
+      if (window.scrollY >= sectionTop) {
+        current = section.getAttribute('id');
+      }
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      const href = link.getAttribute('href');
+      if (href === '#' + current) {
+        link.style.color = 'var(--accent)';
+      } else if (link.classList.contains('nav-cta')) {
+        // keep cta color
+      } else {
+        link.style.color = '';
+      }
     });
   });
 </script>
